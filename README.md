@@ -43,12 +43,14 @@ ClientFlow is a full-stack Mini CRM application designed to manage client enquir
 
 4. Add your own configuration:
 
-   `PORT=5000`  
-   `MONGO_URI=your_mongodb_connection_string`  
-   `JWT_SECRET=your_secret_key`  
+   `PORT=5000`
+   `MONGO_URI=your_mongodb_connection_string`
+   `JWT_SECRET=your_secret_key`
    `NODE_ENV=development`
 
-5. Create the admin account using the admin setup script.
+5. Create the admin account:
+
+   `node scripts/createAdmin.js`
 
 6. Start the development server:
 
@@ -57,6 +59,10 @@ ClientFlow is a full-stack Mini CRM application designed to manage client enquir
 7. Open in your browser:
 
    `http://localhost:5000`
+
+## Live Demo
+
+https://future-fs-02-j13r.onrender.com/
 
 ## Security
 
